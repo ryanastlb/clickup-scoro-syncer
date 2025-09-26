@@ -20,6 +20,24 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Environment configuration
+
+To fetch ClickUp teams and spaces, create a `.env.local` file at the project root and add:
+
+```bash
+CLICKUP_API_TOKEN=your_clickup_personal_token
+```
+
+Then restart the dev server.
+
+You can get a ClickUp personal token from your ClickUp account settings. The token should have access to the teams/spaces you wish to list.
+
+## How to use the Sync button
+
+- Visit the home page and click "Sync from ClickUp".
+- The app will log progress and list all teams and their spaces under your token.
+- If the token is missing or invalid, a clear error will be shown with instructions.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
